@@ -1,0 +1,61 @@
+{
+  "action_ref": "d0f0a32e5290e0e71efc9265d86fe517db80f1c209ddff5106b9f69ba3c181db",
+  "anchor_chain": "Base mainnet (chainId 8453)",
+  "anchor_ref_bytes32": "0xd0f0a32e5290e0e71efc9265d86fe517db80f1c209ddff5106b9f69ba3c181db",
+  "anchor_registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "confirmation": {
+    "approval": {
+      "id": "appr-deadbeef0001",
+      "message": "Approve search query for worked-example.governance-sdk-action-ref-anchor?",
+      "pollUrl": "/api/v1/approvals/appr-deadbeef0001",
+      "status": "approved"
+    },
+    "approvalId": "appr-deadbeef0001",
+    "outcome": "require_approval",
+    "resolved_at_utc": "2026-07-21T16:00:00.000Z"
+  },
+  "envelope": {
+    "action_ref": "d0f0a32e5290e0e71efc9265d86fe517db80f1c209ddff5106b9f69ba3c181db",
+    "capability": "governance-sdk.runWithOutcome",
+    "confirmation_digest": "c2fd6e6ed50cfbf347e6a1f8b830f13460fe893d18ad67b585841799432beef2",
+    "generated_at_utc": "2026-07-21T16:00:00.000Z",
+    "hash_algo": "sha256",
+    "packet_version": "1.0",
+    "params_digest": "ee44df0dc8705b3e1cb6ad4bf0b214a376974e4a7eee0270a2a359fe48e99d6b",
+    "preimage": {
+      "action_type": "governance.action.search",
+      "agent_id": "worked-example.governance-sdk-action-ref-anchor",
+      "scope": "governance-sdk:runWithOutcome:tool:search",
+      "timestamp": "2026-07-21T16:00:00.000Z"
+    },
+    "preimage_format": "jcs-rfc8785-v1",
+    "result_digest": "0b626fda15e9bb75e7725b4be182fd89ec97f0247ecf0b441de42a4cc32ce8f9"
+  },
+  "fixture_id": "governance-sdk-action-outcome-worked-example",
+  "hmac_chain_gap": "governance-sdk's own tamper-evident audit (audit-integrity.ts) is HMAC-SHA256 hash chaining keyed by IntegrityAuditConfig.signingKey ('HMAC signing key -- keep this secret', audit-integrity.ts:27). verify() recomputes the chain with that same key, so the chain proves integrity to whoever holds signingKey -- an operator-side guarantee. action_ref + this on-chain anchor prove the same existence/non-tampering property to anyone who does NOT have the key: a third party recomputes action_ref and the three envelope digests from declared JSON alone and checks a public, permissionless Anchored event -- no shared secret required. Complementary layers, not a claim that HMAC chaining is broken or insufficient for its own purpose.",
+  "jcs_payload": "{\"action_type\":\"governance.action.search\",\"agent_id\":\"worked-example.governance-sdk-action-ref-anchor\",\"scope\":\"governance-sdk:runWithOutcome:tool:search\",\"timestamp\":\"2026-07-21T16:00:00.000Z\"}",
+  "params": {
+    "action": "query",
+    "agentId": "worked-example.governance-sdk-action-ref-anchor",
+    "policyRuleId": "rule-deadbeef-01",
+    "tool": "search"
+  },
+  "preimage": {
+    "action_type": "governance.action.search",
+    "agent_id": "worked-example.governance-sdk-action-ref-anchor",
+    "scope": "governance-sdk:runWithOutcome:tool:search",
+    "timestamp": "2026-07-21T16:00:00.000Z"
+  },
+  "provenance": "Synthetic worked example. ActionOutcome / EnforcementDecision / audit-integrity shapes are modeled on lua-ai-global/governance's own public source (packages/governance/src/action-recorder.ts, policy.ts, remote-enforce.ts, audit-integrity.ts). NOT captured from a running governance-sdk instance, a real policy engine, or a real approval. All ids and outputs are synthetic 'deadbeef' placeholders. No claim that governance-sdk emits action_ref today, or has integrated/adopted/endorsed this pattern.",
+  "result": {
+    "detail": {
+      "source": "worked-example"
+    },
+    "durationMs": 842,
+    "output": "3 results for deadbeef-query",
+    "policyRuleId": "rule-deadbeef-01",
+    "success": true,
+    "tokensUsed": 128
+  },
+  "spec": "action-ref-v1 (argentum-core, docs/spec/action-ref.md)"
+}

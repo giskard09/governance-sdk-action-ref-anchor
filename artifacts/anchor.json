@@ -1,0 +1,13 @@
+{
+  "description": "On-chain anchor of the action_ref produced in this repo.",
+  "provenance_disclaimer": "The anchored ref is action_ref derived per action-ref-v1 for a synthetic governance-sdk (lua-ai-global/governance) ActionOutcome modeled on the SDK's public source (action-recorder.ts, policy.ts, remote-enforce.ts, audit-integrity.ts). NOT produced by a running governance-sdk instance, a real policy engine, or a real approval; no adoption or endorsement by lua-ai-global/governance is implied.",
+  "anchor_ref_bytes32": "0xd0f0a32e5290e0e71efc9265d86fe517db80f1c209ddff5106b9f69ba3c181db",
+  "registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "chain": "Base mainnet (chainId 8453)",
+  "function": "anchor(bytes32)",
+  "event": "Anchored(bytes32 indexed ref, address indexed anchoredBy, uint256 timestamp)",
+  "tx": "0xf00a5317e47d4f4d581eb16bf08b64dde45944706c615299c334f8082562f184",
+  "block": 48936665,
+  "anchored_by": "Rama operator wallet",
+  "anchored_at_utc": "2026-07-21T19:37:57Z"
+}
